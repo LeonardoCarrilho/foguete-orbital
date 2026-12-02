@@ -14,4 +14,8 @@ Jogo de reflexo em **JavaScript puro**: o foguete cai pela gravidade e você ace
 ## Como rodar
 Abra o `index.html` no navegador.
 
+## Limitações conhecidas
+- Sem testes automatizados: a lógica do jogo está junto do código de tela.
+- O recorde fica só no navegador (`localStorage`).
+
 Desenvolvido a partir dos conceitos do módulo bônus de jogos em JavaScript do curso Full Stack Turbo (TipsCode).
